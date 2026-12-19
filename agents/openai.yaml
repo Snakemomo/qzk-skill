@@ -1,0 +1,4 @@
+interface:
+  display_name: "白 QZK 原曲拆谱"
+  short_description: "按歌曲的乐句和强弱选取白 QZK 配置，原曲音频完整保留"
+  default_prompt: "用 $qzk 把白 QZK 的配置按乐句拆进这首歌，可以删段，保持歌曲原样。"
